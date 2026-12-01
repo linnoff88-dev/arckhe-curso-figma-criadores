@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: TESTE-HUMANO.md do formato-curso-v6. Personas: Tainá, fotógrafa de 32 anos, e Álvaro, guia de 61 anos, iniciantes no Figma e sem programaçêo. Situaçêo simulada: leitura no celular em uma pausa de 15 minutos; execuçêo posterior no computador com o arquivo das aulas anteriores. Nêo houve participantes humanos nem execuçêo no Figma.
 
-Evidências: AGENTS.md, context/overview.md, current-state.md, HTML integral das três aulas; capturas de 390 px em output/curso-figma-criadores/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. Imagem assets/kit/fachada.png também inspecionada; dimensões 1672 × 941. Roteiro do kit lido e ZIP conferido: fachada.png e roteiro.txt presentes, sem erro de integridade. O kit informa que nêo contém um .fig pronto.
+Evidências: AGENTS.md, context/overview.md, current-state.md, HTML integral das três aulas; capturas de 390 px em output/arckhe-curso-figma-criadores/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. Imagem assets/kit/fachada.png também inspecionada; dimensões 1672 × 941. Roteiro do kit lido e ZIP conferido: fachada.png e roteiro.txt presentes, sem erro de integridade. O kit informa que nêo contém um .fig pronto.
 
 ## Aula 4 — Crie um quadro com tamanho conhecido
 

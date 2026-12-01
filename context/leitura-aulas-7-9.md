@@ -2,7 +2,7 @@
 
 25/09/2026. TESTE-HUMANO da skill formato-curso-v6. Personas: Tainá, fotógrafa de 32 anos, iniciante no Figma; Álvaro, guia de 61 anos, leigo. Simulaçêo de leitura no celular, com execuçêo proposta no computador. Nêo houve teste com pessoas reais nem operaçêo em uma conta do Figma.
 
-Lidos AGENTS.md, context/overview.md, current-state.md, kit.html, roteiro do kit, aulas 7–9, pré-requisitos das aulas 2, 3, 5 e 6 e seções correspondentes em curso.html. Conferidos os critérios em aulas-editoriais.json. Inspecionados por view_image os três originais de aula, fachada.png e capturas móveis 02, 04, 06 e 08 das aulas 7–9, mais 05 da aula 7, em output/curso-figma-criadores/capturas.
+Lidos AGENTS.md, context/overview.md, current-state.md, kit.html, roteiro do kit, aulas 7–9, pré-requisitos das aulas 2, 3, 5 e 6 e seções correspondentes em curso.html. Conferidos os critérios em aulas-editoriais.json. Inspecionados por view_image os três originais de aula, fachada.png e capturas móveis 02, 04, 06 e 08 das aulas 7–9, mais 05 da aula 7, em output/arckhe-curso-figma-criadores/capturas.
 
 Kit real: o ZIP passou na conferência de integridade e contém fachada.png e roteiro.txt. A imagem de 1672 × 941 permite recortes do arco, parede e bicicleta; nêo é uma série pronta. O kit informa explicitamente que nêo contém .fig. O exercício usa quadro 1080 × 1350, portanto há trabalho real de enquadramento e texto a executar.
 

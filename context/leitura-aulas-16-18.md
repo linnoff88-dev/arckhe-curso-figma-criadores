@@ -2,7 +2,7 @@
 
 25/09/2026. TESTE-HUMANO da skill formato-curso-v6. Tainá, fotógrafa de 32 anos, e Álvaro, guia leigo de 61 anos. Simulaçêo de leitura no celular; a produçêo proposta usa o Figma no computador. Nêo houve teste humano real nem exportaçêo ou importaçêo numa conta Figma.
 
-Evidências: AGENTS.md, context/overview.md e current-state.md; kit.html e roteiro; HTML das aulas 16–18, suas seções v-aula-N em curso.html e critérios de aulas-editoriais.json. Conferida a referência aos cinco critérios da aula 2. Inspeçêo por view_image dos três originais e capturas 02, 04, 06 e 08 de cada aula em output/curso-figma-criadores/capturas. A imagem fonte e a integridade do ZIP também foram verificadas nesta revisêo.
+Evidências: AGENTS.md, context/overview.md e current-state.md; kit.html e roteiro; HTML das aulas 16–18, suas seções v-aula-N em curso.html e critérios de aulas-editoriais.json. Conferida a referência aos cinco critérios da aula 2. Inspeçêo por view_image dos três originais e capturas 02, 04, 06 e 08 de cada aula em output/arckhe-curso-figma-criadores/capturas. A imagem fonte e a integridade do ZIP também foram verificadas nesta revisêo.
 
 ## Aula 16 — Revise a peça com perguntas concretas
 

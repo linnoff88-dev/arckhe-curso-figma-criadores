@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: TESTE-HUMANO.md v6. Personas: Tainá, fotógrafa de 32 anos; Álvaro, guia de 61 anos; ambos iniciantes no método, sem programaçêo. Leitura simulada em celular, intervalo de 15 minutos. Nêo houve teste com pessoas reais nem execuçêo no Figma.
 
-Evidências: regras/contexto do projeto, HTML integral das aulas 13–15; capturas de 390 px em output/curso-figma-criadores/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. A revisêo avalia instruções e coerência visual; nêo certifica a interface de uma conta externa. As ilustrações sêo declaradas como criadas no Codex e nêo como resultados do Figma.
+Evidências: regras/contexto do projeto, HTML integral das aulas 13–15; capturas de 390 px em output/arckhe-curso-figma-criadores/capturas/aula-{13,14,15}, arquivos 02, 04, 06 e 08 de cada aula inspecionados com view_image. A revisêo avalia instruções e coerência visual; nêo certifica a interface de uma conta externa. As ilustrações sêo declaradas como criadas no Codex e nêo como resultados do Figma.
 
 ## Aula 13 — Guarde estilos para repetir escolhas
 
